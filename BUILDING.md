@@ -31,7 +31,7 @@ SHA-256 `378b5434cd1378bef6b2bc527b8c7f0ff2584b273830335bce54d6d0813c8584`.
 ## Application inputs
 
 The quickest way to get the exact native library, language data and weights
-is to download [PureTTS-0.8.apk](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases/download/v0.8/PureTTS-0.8.apk).
+is to download [PureTTS-0.8.apk](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases/download/v0.8/PureTTS-0.8.apk?download=1).
 Run `python tools/restore_assets.py PureTTS-0.8.apk` at the repository root.
 The script verifies the APK hash and extracts only the build inputs.
 It never installs or executes the APK. To build the runtime from source

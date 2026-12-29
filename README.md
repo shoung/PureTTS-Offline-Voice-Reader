@@ -2,7 +2,7 @@
 
 ![PureTTS – Offline Voice Reader](GooglePlay/graphics/feature-en-US.png)
 
-**[Download the Android APK · 0.8](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases/download/v0.8/PureTTS-0.8.apk)** · [Releases & checksums](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases) · [繁體中文](#極簡聽書) · [Privacy policy](https://shoung.github.io/PureTTS-Offline-Voice-Reader/privacy.html)
+**[Download the Android APK · 0.8](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases/download/v0.8/PureTTS-0.8.apk?download=1)** · [Releases & checksums](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases) · [繁體中文](#極簡聽書) · [Privacy policy](https://shoung.github.io/PureTTS-Offline-Voice-Reader/privacy.html)
 
 A free Android book reader from GetLight Games. Open a book, listen with the screen off, and pick up where you stopped. No account, advertising, analytics SDK or Internet permission. Requires Android 10 or later and a 64-bit ARM processor. The APK includes the models for offline use.
 
@@ -23,7 +23,7 @@ Download the APK above on your phone and open it with Android's package installe
 
 ## 極簡聽書
 
-[下載 Android 安裝檔](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases/download/v0.8/PureTTS-0.8.apk) · [隱私權政策](https://shoung.github.io/PureTTS-Offline-Voice-Reader/privacy.html)
+[下載 Android 安裝檔](https://github.com/shoung/PureTTS-Offline-Voice-Reader/releases/download/v0.8/PureTTS-0.8.apk?download=1) · [隱私權政策](https://shoung.github.io/PureTTS-Offline-Voice-Reader/privacy.html)
 
 極簡聽書是擎光遊戲 GetLight Games 製作的免費 Android 閱讀器。支援 Android 10 以上的 ARM64 裝置。內建語音可以直接離線使用，不需註冊。舊版請直接覆蓋安裝，以保留書本、個人聲線和進度。
 
