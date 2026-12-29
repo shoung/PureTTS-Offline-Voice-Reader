@@ -1,0 +1,219 @@
+錄音已取消，請回到頁面後重新錄製。	录音已取消，请返回页面后重新录制。	Recording canceled. Return to the page and record again.	録音をキャンセルしました。画面に戻って録音し直してください。	녹음이 취소되었습니다. 화면으로 돌아가 다시 녹음하세요.	Đã hủy ghi âm. Hãy quay lại trang và ghi âm lại.
+需要麥克風權限才能錄音，請允許後再試。	需要麦克风权限才能录音，请允许后重试。	Microphone permission is required. Allow it and try again.	録音にはマイクの許可が必要です。許可してから再試行してください。	녹음하려면 마이크 권한이 필요합니다. 허용한 후 다시 시도하세요.	Cần quyền micrô để ghi âm. Hãy cấp quyền rồi thử lại.
+請先確認本人授權，再開始錄音。	请先确认本人授权，再开始录音。	Confirm your consent before recording.	本人の同意を確認してから録音してください。	먼저 본인의 동의를 확인한 후 녹음을 시작하세요.	Hãy xác nhận sự đồng ý của chính bạn trước khi ghi âm.
+錄音完成，可以先試聽。	录音完成，可以先试听。	Recording complete. You can preview it now.	録音が完了しました。試聴できます。	녹음이 완료되었습니다. 미리 들어볼 수 있습니다.	Đã ghi âm xong. Bạn có thể nghe thử.
+剩餘 	剩余 	Remaining 	残り 	남은 시간 	Còn 
+ 秒	 秒	 sec	 秒	 초	 giây
+覆寫個人聲線	覆盖个人声线	Replace personal voice	個人音声を上書き	개인 음성 덮어쓰기	Thay giọng cá nhân
+現有的個人聲線將被新的錄音取代。	现有的个人声线将被新录音取代。	The new recording will replace your current personal voice.	現在の個人音声は新しい録音で置き換えられます。	기존 개인 음성이 새 녹음으로 대체됩니다.	Bản ghi mới sẽ thay thế giọng cá nhân hiện tại.
+覆寫	覆盖	Replace	上書き	덮어쓰기	Thay thế
+正在建立個人聲線，請稍候。	正在创建个人声线，请稍候。	Creating your personal voice. Please wait.	個人音声を作成しています。お待ちください。	개인 음성을 만드는 중입니다. 잠시 기다려 주세요.	Đang tạo giọng cá nhân. Vui lòng chờ.
+個人聲線已建立。	个人声线已创建。	Personal voice created.	個人音声を作成しました。	개인 음성이 만들어졌습니다.	Đã tạo giọng cá nhân.
+正在播放原音。	正在播放原音。	Playing the original recording.	元の録音を再生しています。	원본 녹음을 재생하는 중입니다.	Đang phát bản ghi gốc.
+原音播放結束。	原音播放结束。	Original recording finished.	元の録音の再生が終了しました。	원본 녹음 재생이 끝났습니다.	Đã phát xong bản ghi gốc.
+試聽會朗讀另一句話，方便和原聲比較。	试听会朗读另一句话，方便和原声比较。	The preview reads a different sentence for comparison with the original.	試聴では比較しやすいよう別の文を読み上げます。	원본 음성과 비교하기 쉽도록 미리보기에서는 다른 문장을 읽습니다.	Bản nghe thử đọc một câu khác để bạn so sánh với giọng gốc.
+找不到個人聲線	找不到个人声线	Personal voice not found	個人音声が見つかりません	개인 음성을 찾을 수 없습니다.	Không tìm thấy giọng cá nhân
+已套用	已应用	Applied	適用済み	적용됨	Đã áp dụng
+已套用至中文朗讀。	已应用于中文朗读。	Applied to Chinese reading.	中国語の読み上げに適用しました。	중국어 읽기에 적용했습니다.	Đã áp dụng cho phần đọc tiếng Trung.
+確定	确定	OK	確認	확인	OK
+刪除個人聲線	删除个人声线	Delete personal voice	個人音声を削除	개인 음성 삭제	Xóa giọng cá nhân
+刪除後需要重新錄音才能建立。	删除后需要重新录音才能创建。	You will need to record again to recreate it.	削除すると、再作成には録音が必要です。	삭제 후 다시 만들려면 녹음해야 합니다.	Sau khi xóa, bạn cần ghi âm lại để tạo mới.
+刪除	删除	Delete	削除	삭제	Xóa
+正在刪除個人聲線。	正在删除个人声线。	Deleting personal voice.	個人音声を削除しています。	개인 음성을 삭제하는 중입니다.	Đang xóa giọng cá nhân.
+個人聲線已刪除。	个人声线已删除。	Personal voice deleted.	個人音声を削除しました。	개인 음성이 삭제되었습니다.	Đã xóa giọng cá nhân.
+無法刪除個人聲線。	无法删除个人声线。	Could not delete personal voice.	個人音声を削除できませんでした。	개인 음성을 삭제할 수 없습니다.	Không thể xóa giọng cá nhân.
+聲音克隆測試	声音克隆测试	Voice Cloning Test	声のクローンテスト	음성 복제 테스트	Thử nhân bản giọng nói
+本人聲音	本人声音	Your own voice	本人の音声	본인 음성	Giọng của bạn
+請只使用自己的聲音。錄音只在裝置內處理，原音不會存成檔案。	请只使用自己的声音。录音仅在设备上处理，原音不会保存为文件。	Use only your own voice. Recording is processed on this device and the original is not saved as a file.	自分の声だけを使用してください。録音は端末内で処理され、元の音声はファイルに保存されません。	자신의 음성만 사용하세요. 녹음은 기기에서만 처리되며 원본은 파일로 저장되지 않습니다.	Chỉ dùng giọng của bạn. Bản ghi được xử lý trên thiết bị và không được lưu thành tệp gốc.
+✓ 已確認本人授權	✓ 已确认本人授权	✓ Consent confirmed	✓ 本人の同意を確認済み	✓ 본인 동의 확인됨	✓ Đã xác nhận đồng ý
+□ 同意用自己的聲音建立聲線	□ 同意用自己的声音创建声线	□ I agree to create a voice from my own recording	□ 自分の声で音声を作成することに同意する	□ 내 목소리로 음성을 만드는 데 동의합니다	□ Tôi đồng ý tạo giọng từ bản ghi của mình
+朗讀短句	朗读短句	Read a short sentence	短文の読み上げ	짧은 문장 읽기	Đọc câu ngắn
+請以自然語速朗讀約 5 至 8 秒，從頭到尾念出以下文字。	请以自然语速朗读约 5 至 8 秒，从头到尾念出以下文字。	Read the following text from start to finish at a natural pace for about 5 to 8 seconds.	自然な速さで、以下の文章を最初から最後まで約 5～8 秒で読んでください。	아래 글을 자연스러운 속도로 처음부터 끝까지 약 5~8초 동안 읽어 주세요.	Hãy đọc hết đoạn dưới đây với tốc độ tự nhiên trong khoảng 5–8 giây.
+剩餘 12 秒	剩余 12 秒	12 sec remaining	残り 12 秒	12초 남음	Còn 12 giây
+正在完成錄音	正在完成录音	Finishing recording	録音を終了しています	녹음 마무리 중	Đang hoàn tất ghi âm
+停止錄音	停止录音	Stop recording	録音を停止	녹음 중지	Dừng ghi âm
+開始錄音	开始录音	Start recording	録音を開始	녹음 시작	Bắt đầu ghi âm
+重新錄音	重新录音	Record again	録音し直す	다시 녹음	Ghi âm lại
+錄音長度 	录音长度 	Recording length 	録音時間 	녹음 길이 	Thời lượng ghi âm 
+試聽原聲	试听原声	Preview original	元の音声を試聴	원본 음성 미리 듣기	Nghe bản gốc
+建立個人聲線	创建个人声线	Create personal voice	個人音声を作成	개인 음성 만들기	Tạo giọng cá nhân
+我的聲線	我的声线	My voice	自分の音声	내 음성	Giọng của tôi
+試聽我的聲線	试听我的声线	Preview my voice	自分の音声を試聴	내 음성 미리 듣기	Nghe thử giọng của tôi
+已套用至中文朗讀	已应用于中文朗读	Applied to Chinese reading	中国語の読み上げに適用済み	중국어 읽기에 적용됨	Đã áp dụng cho phần đọc tiếng Trung
+套用至中文朗讀	应用于中文朗读	Apply to Chinese reading	中国語の読み上げに適用	중국어 읽기에 적용	Áp dụng cho phần đọc tiếng Trung
+無法啟動麥克風，請確認錄音權限與裝置設定	无法启动麦克风，请确认录音权限与设备设置	Could not start the microphone. Check recording permissions and device settings.	マイクを開始できません。録音の許可と端末設定を確認してください。	마이크를 시작할 수 없습니다. 녹음 권한과 기기 설정을 확인하세요.	Không thể bật micrô. Hãy kiểm tra quyền ghi âm và cài đặt thiết bị.
+錄音太短，請重新錄製	录音太短，请重新录制	Recording too short. Please record again.	録音が短すぎます。録音し直してください。	녹음이 너무 짧습니다. 다시 녹음하세요.	Bản ghi quá ngắn. Vui lòng ghi lại.
+錄音中斷，請重新錄製	录音中断，请重新录制	Recording interrupted. Please record again.	録音が中断されました。録音し直してください。	녹음이 중단되었습니다. 다시 녹음하세요.	Ghi âm bị gián đoạn. Vui lòng ghi lại.
+沒有麥克風權限，請允許錄音	没有麦克风权限，请允许录音	No microphone permission. Please allow recording.	マイクの許可がありません。録音を許可してください。	마이크 권한이 없습니다. 녹음을 허용하세요.	Chưa có quyền micrô. Hãy cho phép ghi âm.
+錄音失敗，請確認麥克風可用	录音失败，请确认麦克风可用	Recording failed. Check that the microphone is available.	録音に失敗しました。マイクが使えるか確認してください。	녹음에 실패했습니다. 마이크를 사용할 수 있는지 확인하세요.	Ghi âm thất bại. Hãy kiểm tra micrô.
+錄音太短，請至少錄製一秒	录音太短，请至少录制一秒	Recording too short. Record at least one second.	録音が短すぎます。1 秒以上録音してください。	녹음이 너무 짧습니다. 최소 1초 이상 녹음하세요.	Bản ghi quá ngắn. Hãy ghi ít nhất một giây.
+錄音音量太低或沒有聲音，請靠近麥克風重錄	录音音量太低或没有声音，请靠近麦克风重录	Recording is too quiet or silent. Move closer to the microphone and record again.	音量が低すぎるか無音です。マイクに近づいて録音し直してください。	소리가 너무 작거나 없습니다. 마이크에 가까이 대고 다시 녹음하세요.	Âm lượng quá nhỏ hoặc không có tiếng. Hãy đến gần micrô và ghi lại.
+錄音爆音嚴重，請離麥克風遠一些重錄	录音严重失真，请离麦克风远一些重录	Recording is heavily clipped. Move farther from the microphone and record again.	音割れが激しいです。マイクから少し離れて録音し直してください。	소리 찢어짐이 심합니다. 마이크에서 조금 떨어져 다시 녹음하세요.	Bản ghi bị vỡ tiếng nhiều. Hãy lùi xa micrô và ghi lại.
+正在取消匯出	正在取消导出	Canceling export	書き出しをキャンセルしています	내보내기 취소 중	Đang hủy xuất
+請選擇 NeuTTS 離線聲線或個人聲線	请选择 NeuTTS 离线声线或个人声线	Select an offline NeuTTS voice or your personal voice.	NeuTTS のオフライン音声または個人音声を選択してください。	NeuTTS 오프라인 음성 또는 개인 음성을 선택하세요.	Hãy chọn giọng NeuTTS ngoại tuyến hoặc giọng cá nhân.
+正在匯出 MP3	正在导出 MP3	Exporting MP3	MP3 を書き出しています	MP3 내보내는 중	Đang xuất MP3
+無法啟動匯出	无法启动导出	Could not start export	書き出しを開始できませんでした	내보내기를 시작할 수 없습니다.	Không thể bắt đầu xuất
+正在匯出 MP3：%d%%	正在导出 MP3：%d%%	Exporting MP3: %d%%	MP3 を書き出し中：%d%%	MP3 내보내는 중: %d%%	Đang xuất MP3: %d%%
+已取消匯出	已取消导出	Export canceled	書き出しをキャンセルしました	내보내기를 취소했습니다.	Đã hủy xuất
+MP3 匯出完成	MP3 导出完成	MP3 export complete	MP3 の書き出しが完了しました	MP3 내보내기 완료	Đã xuất MP3
+匯出失敗，請確認目的檔案與儲存空間	导出失败，请确认目标文件与存储空间	Export failed. Check the destination file and available storage.	書き出しに失敗しました。保存先と空き容量を確認してください。	내보내지 못했습니다. 대상 파일과 저장 공간을 확인하세요.	Xuất thất bại. Hãy kiểm tra tệp đích và dung lượng trống.
+匯出 MP3	导出 MP3	Export MP3	MP3 を書き出す	MP3 내보내기	Xuất MP3
+取消匯出	取消导出	Cancel Export	書き出しをキャンセル	내보내기 취소	Hủy xuất
+離線	离线	Offline	オフライン	오프라인	Ngoại tuyến
+無法試聽聲線	无法试听声线	Could not preview voice	音声を試聴できませんでした	음성을 미리 들을 수 없습니다.	Không thể nghe thử giọng
+建立個人聲線失敗，請確認錄音與逐字稿	创建个人声线失败，请确认录音与逐字稿	Could not create personal voice. Check the recording and transcript.	個人音声を作成できませんでした。録音と文字起こしを確認してください。	개인 음성을 만들 수 없습니다. 녹음과 대본을 확인하세요.	Không thể tạo giọng cá nhân. Hãy kiểm tra bản ghi và bản chép lời.
+錄音偏短，聲線可能較不相似	录音偏短，声线可能较不相似	Recording is short; the voice may sound less similar.	録音が短いため、声があまり似ない可能性があります。	녹음이 짧아 목소리가 덜 비슷할 수 있습니다.	Bản ghi hơi ngắn nên giọng có thể ít giống hơn.
+錄音偏長，合成可能較慢	录音偏长，合成可能较慢	Recording is long; synthesis may be slower.	録音が長いため、合成に時間がかかる場合があります。	녹음이 길어 합성이 느릴 수 있습니다.	Bản ghi hơi dài nên việc tổng hợp có thể chậm hơn.
+錄音頭尾可能有雜音	录音开头和结尾可能有杂音	There may be noise at the start or end of the recording.	録音の冒頭や末尾に雑音がある可能性があります。	녹음의 시작이나 끝에 잡음이 있을 수 있습니다.	Đầu hoặc cuối bản ghi có thể có tạp âm.
+部分字詞時間可能有誤	部分字词时间可能有误	Some word timings may be inaccurate.	一部の語のタイミングが不正確な可能性があります。	일부 단어의 타이밍이 부정확할 수 있습니다.	Thời điểm của một số từ có thể chưa chính xác.
+無法刪除個人聲線	无法删除个人声线	Could not delete personal voice	個人音声を削除できませんでした	개인 음성을 삭제할 수 없습니다.	Không thể xóa giọng cá nhân
+朗讀	朗读	Reading	読み上げ	낭독	Đọc thành tiếng
+極簡聽書	极简听书	PureTTS: Offline Voice Reader	PureTTS	PureTTS	PureTTS
+來源 App 未提供讀取權限，請從「開啟書本」選擇檔案	来源 App 未提供读取权限，请从“打开书本”选择文件	The source app did not grant read access. Select the file using “Open book”.	元のアプリから読み取り権限が付与されていません。「本を開く」から選択してください。	원본 앱에서 읽기 권한을 제공하지 않았습니다. ‘책 열기’에서 파일을 선택하세요.	Ứng dụng nguồn chưa cấp quyền đọc. Hãy chọn tệp qua “Mở sách”.
+無法讀取分享的檔案，請下載後再從「開啟書本」選檔	无法读取分享的文件，请下载后再从“打开书本”选文件	Could not read the shared file. Download it, then select it using “Open book”.	共有ファイルを読み取れません。ダウンロード後、「本を開く」から選択してください。	공유 파일을 읽을 수 없습니다. 다운로드 후 ‘책 열기’에서 선택하세요.	Không thể đọc tệp được chia sẻ. Hãy tải xuống rồi chọn qua “Mở sách”.
+無法開啟這本書，請選擇 TXT、MD、EPUB 或 PDF 檔案	无法打开这本书，请选择 TXT、MD、EPUB 或 PDF 文件	Could not open this book. Select a TXT, MD, EPUB or PDF file.	本を開けません。TXT、MD、EPUB、PDF ファイルを選択してください。	책을 열 수 없습니다. TXT, MD, EPUB 또는 PDF 파일을 선택하세요.	Không thể mở sách. Hãy chọn tệp TXT, MD, EPUB hoặc PDF.
+找不到這本書的閱讀紀錄	找不到这本书的阅读记录	Reading history for this book not found	この本の読書履歴が見つかりません	이 책의 읽기 기록을 찾을 수 없습니다.	Không tìm thấy lịch sử đọc của sách này
+無法開啟閱讀紀錄	无法打开阅读记录	Could not open reading history	読書履歴を開けませんでした	읽기 기록을 열 수 없습니다.	Không thể mở lịch sử đọc
+目前無法取得音訊，請稍後再試	目前无法获取音频，请稍后重试	Audio is unavailable right now. Try again later.	現在、音声を取得できません。後でもう一度お試しください。	지금은 오디오를 가져올 수 없습니다. 나중에 다시 시도하세요.	Hiện không thể lấy âm thanh. Vui lòng thử lại sau.
+語音合成未完成	语音合成未完成	Speech synthesis incomplete	音声合成が完了しませんでした	음성 합성이 완료되지 않았습니다.	Tổng hợp giọng nói chưa hoàn tất
+找不到可用的系統聲線	找不到可用的系统声线	No available system voice	利用可能なシステム音声が見つかりません	사용 가능한 시스템 음성을 찾을 수 없습니다.	Không tìm thấy giọng hệ thống khả dụng
+無法朗讀，請確認聲線及手機的可用儲存空間，再按播放重試	无法朗读，请确认声线及手机的可用存储空间，再按播放重试	Could not read aloud. Check the voice and available device storage, then tap Play to retry.	読み上げできません。音声と端末の空き容量を確認し、再生を押して再試行してください。	읽을 수 없습니다. 음성과 기기의 남은 저장 공간을 확인한 후 재생을 눌러 다시 시도하세요.	Không thể đọc thành tiếng. Hãy kiểm tra giọng và dung lượng trống rồi nhấn Phát để thử lại.
+上一段	上一段	Previous passage	前の段落	이전 문단	Đoạn trước
+暫停	暂停	Pause	一時停止	일시정지	Tạm dừng
+播放	播放	Play	再生	재생	Phát
+下一段	下一段	Next passage	次の段落	다음 문단	Đoạn sau
+女聲	女声	Female voice	女性音声	여성 음성	Giọng nữ
+男聲	男声	Male voice	男性音声	남성 음성	Giọng nam
+系統聲音	系统声音	System voice	システム音声	시스템 음성	Giọng hệ thống
+粵語	粤语	Cantonese	広東語	광둥어	Tiếng Quảng Đông
+聲線	声线	Voice	音声	음성	Giọng nói
+需網路	需网络	Internet required	ネット接続が必要	인터넷 필요	Cần Internet
+系統語音引擎無法啟動	系统语音引擎无法启动	Could not start system speech engine	システム音声エンジンを開始できませんでした	시스템 음성 엔진을 시작할 수 없습니다.	Không thể khởi động bộ máy giọng nói hệ thống
+找不到可用的系統聲線，請先安裝離線語音	找不到可用的系统声线，请先安装离线语音	No system voice available. Install an offline voice first.	利用可能なシステム音声がありません。先にオフライン音声をインストールしてください。	사용 가능한 시스템 음성이 없습니다. 먼저 오프라인 음성을 설치하세요.	Không có giọng hệ thống khả dụng. Hãy cài giọng ngoại tuyến trước.
+系統語音合成失敗	系统语音合成失败	System speech synthesis failed	システム音声の合成に失敗しました	시스템 음성 합성 실패	Tổng hợp giọng hệ thống thất bại
+語音檔案格式錯誤	语音文件格式错误	Invalid audio file format	音声ファイルの形式が無効です	오디오 파일 형식 오류	Định dạng tệp âm thanh không hợp lệ
+語音檔案不完整	语音文件不完整	Incomplete audio file	音声ファイルが不完全です	오디오 파일이 불완전합니다.	Tệp âm thanh chưa hoàn chỉnh
+不支援的系統語音格式	不支持的系统语音格式	Unsupported system audio format	未対応のシステム音声形式です	지원하지 않는 시스템 오디오 형식입니다.	Định dạng âm thanh hệ thống không được hỗ trợ
+語音長度異常	语音长度异常	Invalid audio length	音声の長さが異常です	오디오 길이가 비정상입니다.	Độ dài âm thanh bất thường
+請以中文朗讀下列文字，約 5 至 8 秒。	请用中文朗读下列文字，约 5 至 8 秒。	Read the following text in Chinese for about 5 to 8 seconds.	以下の文章を中国語で約 5～8 秒で読んでください。	아래 중국어 문장을 약 5~8초 동안 읽어 주세요.	Hãy đọc đoạn dưới đây bằng tiếng Trung trong khoảng 5–8 giây.
+返回	返回	Back	戻る	뒤로	Quay lại
+目錄	目录	Contents	目次	목차	Mục lục
+朗讀聲音	朗读声音	Reading voice	読み上げ音声	낭독 음성	Giọng đọc
+關閉  ›	关闭  ›	Off  ›	オフ  ›	끄기  ›	Tắt  ›
+%02d:%02d  ›	%02d:%02d  ›	%02d:%02d  ›	%02d:%02d  ›	%02d:%02d  ›	%02d:%02d  ›
+設定	设置	Settings	設定	설정	Cài đặt
+內建聲線與 Android 系統語音	内置声线与 Android 系统语音	Built-in and Android system voices	内蔵音声と Android のシステム音声	내장 음성과 Android 시스템 음성	Giọng tích hợp và giọng hệ thống Android
+  ›	  ›	  ›	  ›	  ›	  ›
+睡眠定時	睡眠定时	Sleep Timer	スリープタイマー	취침 타이머	Hẹn giờ ngủ
+時間到自動暫停，保留閱讀進度	时间到自动暂停，保留阅读进度	Pause and save progress when time is up	時間になると一時停止し、進捗を保存	시간이 되면 일시 정지하고 진행 상황 저장	Tự dừng và lưu tiến độ khi hết giờ
+錄下自己的聲音，在手機建立中文聲線	录下自己的声音，在手机建立中文声线	Record your voice to create a Chinese voice on your phone	自分の声を録音して端末で中国語音声を作成	목소리를 녹음해 휴대폰에서 중국어 음성 만들기	Ghi giọng để tạo giọng đọc tiếng Trung trên điện thoại
+實驗  ›	实验  ›	Experimental  ›	実験機能  ›	실험 기능  ›	Thử nghiệm  ›
+整本書 · 離線合成	整本书 · 离线合成	Full book · Offline synthesis	全編 · オフライン合成	책 전체 · 오프라인 합성	Cả sách · Tổng hợp ngoại tuyến
+偏好設定	偏好设置	Preferences	環境設定	환경 설정	Tùy chọn
+介面語言	界面语言	Interface Language	表示言語	화면 언어	Ngôn ngữ giao diện
+隱私與開源授權	隐私与开源许可	Privacy and Open Source Licenses	プライバシーとオープンソースライセンス	개인정보 및 오픈소스 라이선스	Quyền riêng tư và giấy phép mã nguồn mở
+關於	关于	About	アプリ情報	정보	Giới thiệu
+© 2026 擎光遊戲 GetLight Games	© 2026 擎光游戏 GetLight Games	© 2026 GetLight Games	© 2026 GetLight Games	© 2026 GetLight Games	© 2026 GetLight Games
+從選定時間開始倒數。到時會暫停朗讀，下次能從原處繼續。	从选定时间开始倒计时。到时会暂停朗读，下次可从原处继续。	Start a countdown. Reading pauses when it ends and can resume from the same place.	選んだ時間からカウントダウンします。終了時に一時停止し、続きから再開できます。	선택한 시간부터 카운트다운합니다. 종료되면 낭독을 멈추고 다음에 이어서 읽습니다.	Đếm ngược từ thời gian đã chọn. Khi hết giờ, bài đọc tạm dừng và có thể tiếp tục từ chỗ cũ.
+關閉定時	关闭定时	Turn Off Timer	タイマーを解除	타이머 끄기	Tắt hẹn giờ
+%d 分鐘	%d 分钟	%d min	%d 分	%d분	%d phút
+已關閉	已关闭	Off	オフ	꺼짐	Đã tắt
+取消	取消	Cancel	キャンセル	취소	Hủy
+請先開啟書本。	请先打开书本。	Open a book first.	先に本を開いてください。	먼저 책을 여세요.	Hãy mở sách trước.
+匯出僅支援內建或個人聲線，請先切換朗讀聲音。	导出仅支持内置或个人声线，请先切换朗读声音。	Export requires a built-in or personal voice. Change the reading voice first.	書き出しには内蔵音声か個人音声が必要です。読み上げ音声を変更してください。	내보내기는 내장 또는 개인 음성만 지원합니다. 먼저 낭독 음성을 바꾸세요.	Chỉ có thể xuất bằng giọng tích hợp hoặc giọng cá nhân. Hãy đổi giọng đọc trước.
+ · 	 · 	 · 	 · 	 · 	 · 
+從第一段開始匯出，朗讀會暫停。長書需要較多時間與空間，請只匯出有權使用的內容。	从第一段开始导出，朗读会暂停。长书需要较多时间与空间，请只导出有权使用的内容。	Export starts at the first passage and pauses reading. Long books need more time and space. Export only content you have rights to use.	最初の段落から書き出し、読み上げは一時停止します。長い本には時間と容量が必要です。利用権のある内容のみ書き出してください。	첫 문단부터 내보내며 낭독은 일시 정지됩니다. 긴 책은 시간과 공간이 더 필요합니다. 사용 권한이 있는 내용만 내보내세요.	Xuất từ đoạn đầu và tạm dừng đọc. Sách dài cần thêm thời gian và dung lượng. Chỉ xuất nội dung bạn có quyền sử dụng.
+選擇儲存位置	选择保存位置	Choose Save Location	保存先を選択	저장 위치 선택	Chọn nơi lưu
+本機資料	本机数据	Local Data	端末内のデータ	기기 내 데이터	Dữ liệu trên máy
+書本、進度和個人聲線儲存在手機內。錄音只用來建立自己的聲線，離開測試頁後即捨棄原音。可在歷史紀錄或聲音克隆測試頁個別刪除。	书本、进度和个人声线保存在手机内。录音仅用于创建自己的声线，离开测试页后即丢弃原音。可在历史记录或声音克隆测试页分别删除。	Books, progress and personal voices stay on your phone. Recordings only create your voice and are discarded when you leave the test page. Delete items individually in History or Voice Cloning Test.	本、進捗、個人音声は端末に保存されます。録音は個人音声の作成にのみ使い、テスト画面を離れると破棄します。履歴や声のクローンテスト画面で個別に削除できます。	책, 진행 상황, 개인 음성은 휴대폰에 저장됩니다. 녹음은 개인 음성 생성에만 사용하며 테스트 화면을 나가면 폐기합니다. 기록 또는 음성 복제 테스트에서 개별 삭제할 수 있습니다.	Sách, tiến độ và giọng cá nhân được lưu trên điện thoại. Bản ghi chỉ dùng để tạo giọng của bạn và bị xóa khi rời trang thử nghiệm. Có thể xóa từng mục trong Lịch sử hoặc trang thử giọng.
+內建 NeuTTS 在手機完成朗讀。選用 Android 系統語音時，文字會交由該引擎處理。使用連網聲線時，文字可能傳至其伺服器。	内置 NeuTTS 在手机上完成朗读。选用 Android 系统语音时，文字会交由该引擎处理。使用联网声线时，文字可能传至其服务器。	Built-in NeuTTS reads on your phone. Android system voices process text through their engine. Online voices may send text to their servers.	内蔵 NeuTTS は端末で読み上げます。Android のシステム音声を選ぶと、そのエンジンが文章を処理します。オンライン音声ではサーバーに送信される場合があります。	내장 NeuTTS는 휴대폰에서 읽습니다. Android 시스템 음성은 해당 엔진이 텍스트를 처리합니다. 온라인 음성은 서버로 텍스트를 보낼 수 있습니다.	NeuTTS tích hợp đọc trên điện thoại. Giọng hệ thống Android xử lý văn bản bằng bộ máy đó. Giọng trực tuyến có thể gửi văn bản đến máy chủ.
+匯出的 MP3 會存放在你選擇的位置。若選擇雲端硬碟，檔案會由該服務處理。	导出的 MP3 会保存在你选择的位置。若选择云盘，文件会由该服务处理。	Exported MP3s are saved where you choose. If you choose cloud storage, that service handles the file.	書き出した MP3 は選んだ場所に保存します。クラウドを選ぶと、そのサービスがファイルを処理します。	내보낸 MP3는 선택한 위치에 저장됩니다. 클라우드를 선택하면 해당 서비스가 파일을 처리합니다.	MP3 được lưu ở nơi bạn chọn. Nếu chọn lưu trữ đám mây, dịch vụ đó sẽ xử lý tệp.
+第三方授權	第三方许可	Third-Party Licenses	サードパーティライセンス	타사 라이선스	Giấy phép bên thứ ba
+Jump3r · LGPL 2.1	Jump3r · LGPL 2.1	Jump3r · LGPL 2.1	Jump3r · LGPL 2.1	Jump3r · LGPL 2.1	Jump3r · LGPL 2.1
+NeuTTS Mini 1	NeuTTS Mini 1	NeuTTS Mini 1	NeuTTS Mini 1	NeuTTS Mini 1	NeuTTS Mini 1
+語音引擎與聲線	语音引擎与声线	Speech Engine and Voices	音声エンジンと音声	음성 엔진 및 목소리	Bộ máy và giọng đọc
+Noto Serif TC	Noto Serif TC	Noto Serif TC	Noto Serif TC	Noto Serif TC	Noto Serif TC
+PDFBox 與 Bouncy Castle	PDFBox 与 Bouncy Castle	PDFBox and Bouncy Castle	PDFBox と Bouncy Castle	PDFBox 및 Bouncy Castle	PDFBox và Bouncy Castle
+Apache License 2.0	Apache License 2.0	Apache License 2.0	Apache License 2.0	Apache License 2.0	Apache License 2.0
+開源授權	开源许可	Open Source Licenses	オープンソースライセンス	오픈소스 라이선스	Giấy phép mã nguồn mở
+無法讀取授權檔案	无法读取许可文件	Unable to read the license file	ライセンスファイルを読み込めません	라이선스 파일을 읽을 수 없습니다	Không thể đọc tệp giấy phép
+書本語言	书本语言	Book Language	本の言語	책 언어	Ngôn ngữ sách
+自動判斷	自动判断	Detect Automatically	自動判定	자동 감지	Tự nhận diện
+手動指定	手动指定	Set Manually	手動指定	수동 지정	Chọn thủ công
+未開書時可先設定中文聲線。開書後就能選擇其他語言。	未打开书时可先设置中文声线。打开书后即可选择其他语言。	You can set a Chinese voice before opening a book. Open a book to choose other languages.	本を開く前は中国語音声を設定できます。本を開くと他の言語も選べます。	책을 열기 전에는 중국어 음성을 설정할 수 있습니다. 책을 열면 다른 언어도 선택할 수 있습니다.	Bạn có thể đặt giọng tiếng Trung trước khi mở sách. Mở sách để chọn các ngôn ngữ khác.
+Android 系統語音	Android 系统语音	Android System Voices	Android システム音声	Android 시스템 음성	Giọng hệ thống Android
+內建與個人聲線	内置与个人声线	Built-in and Personal Voices	内蔵・個人音声	내장 및 개인 음성	Giọng tích hợp và cá nhân
+  ·  使用中	  ·  使用中	  ·  In Use	  ·  使用中	  ·  사용 중	  ·  Đang dùng
+試聽	试听	Preview	試聴	미리 듣기	Nghe thử
+試聽 	试听 	Preview 	試聴 	미리 듣기 	Nghe thử 
+準備試聽 	准备试听 	Preparing preview 	試聴を準備中 	미리 듣기 준비 중 	Đang chuẩn bị nghe thử 
+尚無%s聲線，可到系統設定安裝。	暂无%s声线，可到系统设置安装。	No %s voices available. Install one in system settings.	%sの音声がありません。システム設定からインストールできます。	%s 음성이 없습니다. 시스템 설정에서 설치하세요.	Chưa có giọng %s. Bạn có thể cài trong cài đặt hệ thống.
+正在讀取手機上的語音…	正在读取手机上的语音…	Loading voices on your phone…	端末の音声を読み込み中…	휴대폰 음성을 불러오는 중…	Đang tải giọng trên điện thoại…
+系統語音設定	系统语音设置	System Voice Settings	システム音声設定	시스템 음성 설정	Cài đặt giọng hệ thống
+請到手機設定搜尋「文字轉語音」	请到手机设置搜索“文字转语音”	Search your phone settings for “Text-to-speech”	端末設定で「テキスト読み上げ」を検索してください	휴대폰 설정에서 ‘텍스트 음성 변환’을 검색하세요	Tìm “Chuyển văn bản thành giọng nói” trong cài đặt điện thoại
+點聲線名稱即可選用。每種語言會分別記住上次的選擇。試聽會先暫停朗讀。	点声线名称即可选用。每种语言会分别记住上次的选择。试听会先暂停朗读。	Tap a voice name to select it. Your last choice is saved per language. Preview pauses reading.	音声名をタップして選択します。言語ごとに前回の選択を保存します。試聴時は読み上げを一時停止します。	음성 이름을 눌러 선택하세요. 언어별로 마지막 선택을 저장합니다. 미리 들을 때 낭독이 잠시 멈춥니다.	Chạm tên giọng để chọn. Lựa chọn gần nhất được lưu theo từng ngôn ngữ. Nghe thử sẽ tạm dừng đọc.
+使用連網語音	使用联网语音	Use Online Voice	オンライン音声を使用	온라인 음성 사용	Dùng giọng trực tuyến
+系統語音引擎可能將朗讀文字傳到伺服器，並使用行動數據。	系统语音引擎可能将朗读文字传到服务器，并使用移动数据。	The system voice engine may send reading text to a server and use mobile data.	システム音声エンジンは読み上げ文章をサーバーに送信し、モバイルデータを使用する場合があります。	시스템 음성 엔진이 낭독 텍스트를 서버로 보내고 모바일 데이터를 사용할 수 있습니다.	Bộ máy giọng hệ thống có thể gửi văn bản đến máy chủ và dùng dữ liệu di động.
+繼續	继续	Continue	続ける	계속	Tiếp tục
+依書籍資訊與內文判斷	根据书籍信息与正文判断	Detect from book details and text	本の情報と本文から判定	책 정보와 본문으로 감지	Dựa vào thông tin và nội dung sách
+使用中	使用中	In Use	使用中	사용 중	Đang dùng
+內建離線聲線	内置离线声线	Built-in Offline Voice	内蔵オフライン音声	내장 오프라인 음성	Giọng ngoại tuyến tích hợp
+共 %d 段	共 %d 段	%d passages	全 %d 段落	총 %d개 문단	%d đoạn
+第 %d 頁	第 %d 页	Page %d	%d ページ	%d쪽	Trang %d
+●  	●  	●  	●  	●  	●  
+跟隨系統	跟随系统	Follow System	システムに従う	시스템 설정 따르기	Theo hệ thống
+英文	英文	English	英語	영어	Tiếng Anh
+中文	中文	Chinese	中国語	중국어	Tiếng Trung
+日文	日文	Japanese	日本語	일본어	Tiếng Nhật
+韓文	韩文	Korean	韓国語	한국어	Tiếng Hàn
+越南文	越南文	Vietnamese	ベトナム語	베트남어	Tiếng Việt
+離線聽書	离线听书	Offline Voice Reader	オフライン朗読	오프라인 낭독	Đọc sách ngoại tuyến
+開啟書本	打开书本	Open book	本を開く	책 열기	Mở sách
+歷史紀錄	历史记录	History	履歴	기록	Lịch sử
+回封面	返回封面	Back to cover	表紙に戻る	표지로	Về bìa
+閱讀進度	阅读进度	Reading progress	読書の進み具合	읽기 진행률	Tiến độ đọc
+切換頁面反白	切换页面反白	Switch page theme	配色を切り替える	화면 테마 변경	Đổi màu trang
+選擇段落	选择段落	Seek	段落を選択	문단 선택	Chọn đoạn
+切換淺色書頁	切换浅色书页	Light page	ライトモード	밝은 화면	Trang sáng
+切換反白書頁	切换反白书页	Dark page	ダークモード	어두운 화면	Trang tối
+開書中…	正在打开…	Opening…	開いています…	여는 중…	Đang mở…
+回到朗讀	回到朗读	Follow voice	朗読に戻る	낭독 위치로	Theo giọng đọc
+全書完	全书完	Finished	読了	완독	Hết sách
+定時  	定时  	Timer  	タイマー  	타이머  	Hẹn giờ  
+準備朗讀…	准备朗读…	Preparing…	準備中…	준비 중…	Chuẩn bị…
+朗讀中	朗读中	Playing	再生中	재생 중	Đang phát
+已暫停  ·  	已暂停  ·  	Paused · 	一時停止 · 	일시정지 · 	Tạm dừng · 
+待播放	待播放	Ready	再生待ち	대기 중	Sẵn sàng
+已暫停	已暂停	Paused	一時停止	일시정지	Tạm dừng
+讀取中…	读取中…	Loading…	読込中…	불러오는 중…	Đang tải…
+繼續閱讀  ·  	继续阅读  ·  	Resume  ·  	続きから  ·  	이어 읽기  ·  	Đọc tiếp  ·  
+重新播放	重新播放	Replay	最初から再生	다시 재생	Phát lại
+播放速度	播放速度	Playback speed	再生速度	재생 속도	Tốc độ phát
+關閉	关闭	Close	閉じる	닫기	Đóng
+移除紀錄	移除记录	Remove from history	履歴から削除	기록 삭제	Xóa khỏi lịch sử
+移除閱讀紀錄	移除阅读记录	Remove from history?	履歴から削除しますか？	기록을 삭제할까요?	Xóa lịch sử?
+移除《%s》的進度和副本？原始檔案會保留。	移除《%s》的进度和副本？原文件会保留。	Remove progress and the local copy of “%s”? The original file will be kept.	「%s」の進捗とアプリ内のコピーを削除します。元のファイルは残ります。	‘%s’의 진행 정보와 앱 내 사본을 삭제할까요? 원본은 유지됩니다.	Xóa tiến độ và bản sao của “%s”? Tệp gốc vẫn được giữ lại.
+移除	移除	Remove	削除	삭제	Xóa
+請分享 TXT、MD、EPUB、PDF 或純文字，或從「開啟書本」選檔	请分享 TXT、MD、EPUB、PDF 或纯文本，或从“打开书本”选文件	Share a TXT, MD, EPUB, PDF or plain text, or tap Open book.	TXT、MD、EPUB、PDF、テキストを共有するか「本を開く」を選んでください。	TXT, MD, EPUB, PDF, 텍스트를 공유하거나 책 열기를 누르세요.	Chia sẻ TXT, MD, EPUB, PDF, văn bản hoặc chọn Mở sách.
+請先啟用系統檔案選擇器	请先启用系统文件选择器	Enable the system file picker first.	システムのファイル選択機能を有効にしてください。	시스템 파일 선택기를 사용 설정하세요.	Hãy bật trình chọn tệp hệ thống.
+無題	无题	Untitled	無題	제목 없음	Không tên
+分享文字	分享文本	Shared text	共有テキスト	공유 텍스트	Văn bản chia sẻ
+無法讀取檔案	无法读取文件	Unable to read this file.	ファイルを読めません。	파일을 읽을 수 없습니다.	Không thể đọc tệp.
+檔案超過大小限制	文件超过大小限制	File too large.	ファイルが大きすぎます。	파일이 너무 큽니다.	Tệp quá lớn.
+文字超過大小限制	文本超过大小限制	Text too long.	テキストが長すぎます。	텍스트가 너무 깁니다.	Văn bản quá dài.
+段落太多，請分成較小的檔案	段落太多，请分成较小的文件	Too many passages. Split the book into smaller files.	段落が多すぎます。ファイルを分割してください。	문단이 너무 많습니다. 파일을 나누세요.	Quá nhiều đoạn. Hãy chia nhỏ tệp.
+此 PDF 沒有文字，掃描影像需要先進行 OCR	此 PDF 没有文字，扫描图像需要先进行 OCR	No text found. Run OCR on this scanned PDF first.	テキストがありません。スキャンした PDF には OCR が必要です。	텍스트가 없습니다. 스캔한 PDF에 OCR을 먼저 실행하세요.	PDF không có văn bản. Hãy chạy OCR trước.
+此 PDF 含有密碼或 DRM 保護，無法匯入	此 PDF 含有密码或 DRM 保护，无法导入	Password-protected or DRM-protected PDFs cannot be imported.	パスワードまたは DRM で保護された PDF は読み込めません。	암호 또는 DRM으로 보호된 PDF는 가져올 수 없습니다.	Không thể nhập PDF có mật khẩu hoặc DRM.
+此 EPUB 含有 DRM 保護，無法匯入	此 EPUB 含有 DRM 保护，无法导入	DRM-protected EPUBs cannot be imported.	DRM で保護された EPUB は読み込めません。	DRM으로 보호된 EPUB는 가져올 수 없습니다.	Không thể nhập EPUB có DRM.
+請選擇 TXT、MD、EPUB 或 PDF 檔案	请选择 TXT、MD、EPUB 或 PDF 文件	Choose a TXT, MD, EPUB or PDF file.	TXT、MD、EPUB、PDF を選択してください。	TXT, MD, EPUB 또는 PDF를 선택하세요.	Chọn tệp TXT, MD, EPUB hoặc PDF.
+這個檔案沒有可朗讀的文字	此文件没有可朗读的文本	This file has no readable text.	読めるテキストがありません。	읽을 텍스트가 없습니다.	Tệp không có văn bản đọc được.
+播放速度 	播放速度 	Playback speed 	再生速度 	재생 속도 	Tốc độ phát 
+移除紀錄 	移除记录 	Remove from history 	履歴から削除 	기록 삭제 	Xóa khỏi lịch sử 
+回報不當語音	举报不当语音	Report harmful audio	不適切な音声を報告	부적절한 음성 신고	Báo cáo âm thanh vi phạm
+選擇原因後，請在 GitHub 登入並確認提交。回報會公開，請勿附上私人資料。	选择原因后，请登录 GitHub 并确认提交。举报会公开，请勿附上私人信息。	Choose a reason, then sign in to GitHub and confirm submission. Reports are public. Do not include personal details.	理由を選び、GitHub にログインして送信してください。報告は公開されます。個人情報を含めないでください。	사유를 선택한 후 GitHub에 로그인해 제출하세요. 신고는 공개되므로 개인 정보를 포함하지 마세요.	Chọn lý do rồi đăng nhập GitHub để xác nhận gửi. Báo cáo sẽ công khai. Không cung cấp thông tin cá nhân.
+只會預填類別和版本，不包含書籍內容或聲音。	只会预填类别和版本，不含书籍内容或声音。	Only the category and app version are filled in. No book text or audio is included.	種類とバージョンのみ入力されます。本文や音声は含まれません。	유형과 버전만 자동 입력됩니다. 책 내용이나 음성은 포함되지 않습니다.	Chỉ điền sẵn loại báo cáo và phiên bản. Không đính kèm văn bản hay âm thanh.
+冒用身分	冒用身份	Impersonation	なりすまし	사칭	Mạo danh
+不當或有害內容	不当或有害内容	Harmful content	有害な内容	유해 콘텐츠	Nội dung có hại
+其他語音問題	其他语音问题	Other voice issue	その他の音声の問題	기타 음성 문제	Vấn đề khác về giọng đọc
+回報由 GitHub 處理，提交後內容與帳號會公開。	举报由 GitHub 处理，提交后内容和账号会公开。	GitHub processes reports. Your account and submitted text are public.	報告は GitHub で処理され、アカウントと内容が公開されます。	신고는 GitHub에서 처리되며 계정과 내용이 공개됩니다.	GitHub xử lý báo cáo. Tài khoản và nội dung đã gửi sẽ công khai.
+禁止冒用他人身分、欺騙或製作有害內容。	禁止冒充他人、欺骗或制作有害内容。	Do not impersonate anyone, deceive others or create harmful content.	なりすまし、詐欺、有害なコンテンツの作成は禁止です。	사칭, 기만, 유해 콘텐츠 제작은 금지됩니다.	Không mạo danh, lừa đảo hoặc tạo nội dung có hại.

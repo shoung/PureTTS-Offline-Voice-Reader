@@ -1,0 +1,10 @@
+PureTTS is a free, ad-free reader for Android. Open a book, listen as you read, and pick up where you left off.
+
+• Read TXT, Markdown, unencrypted EPUB, and PDFs with selectable text. Scanned PDFs require text recognition elsewhere.
+• Listen offline with built-in Chinese, English, and Korean voices. Japanese, Vietnamese, and other languages use voices installed on your device. Some system voices require an internet connection.
+• Follow the text during playback, listen on the lock screen, set a sleep timer, and adjust playback speed.
+• Export an entire book as an MP3 using a built-in voice or your own cloned voice.
+• Experiment with creating a personal voice in Chinese from your own recording and transcript.
+• Choose from six interface languages.
+
+Requires Android 10 or later on an ARM64 device.

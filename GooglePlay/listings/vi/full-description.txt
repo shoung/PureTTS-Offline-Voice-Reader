@@ -1,0 +1,10 @@
+PureTTS là ứng dụng đọc sách miễn phí, không có quảng cáo. Bạn có thể vừa nghe vừa theo dõi văn bản và tiếp tục từ chỗ đã dừng.
+
+• Hỗ trợ TXT, Markdown, EPUB không mã hóa và PDF có văn bản. Không nhận dạng chữ trong PDF chỉ có hình ảnh.
+• Có giọng ngoại tuyến tiếng Trung, Anh và Hàn. Tiếng Nhật, Việt và các ngôn ngữ khác dùng giọng hệ thống đã cài trên thiết bị. Một số giọng cần kết nối mạng.
+• Hỗ trợ phát trên màn hình khóa, hẹn giờ ngủ và điều chỉnh tốc độ đọc.
+• Xuất toàn bộ sách thành MP3 bằng giọng tích hợp hoặc giọng cá nhân của bạn.
+• Tính năng thử nghiệm giọng cá nhân bằng tiếng Trung dùng bản ghi và bản chép lời của chính bạn.
+• Giao diện có sáu ngôn ngữ.
+
+Yêu cầu Android 10 trở lên trên thiết bị ARM64.

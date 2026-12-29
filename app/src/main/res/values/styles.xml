@@ -1,0 +1,12 @@
+<resources>
+    <style name="PaperTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#91452F</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F9EFD9</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

@@ -1,0 +1,1 @@
+Phiên bản 0.8 thêm tính năng xuất cả sách ra MP3 bằng giọng tích hợp hoặc giọng cá nhân, giao diện sáu ngôn ngữ và tính năng thử nghiệm giọng cá nhân tiếng Trung.

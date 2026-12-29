@@ -1,0 +1,1 @@
+Version 0.8 adds whole-book MP3 export for built-in and personal voices, along with a six-language interface and an experimental Chinese personal voice feature.
