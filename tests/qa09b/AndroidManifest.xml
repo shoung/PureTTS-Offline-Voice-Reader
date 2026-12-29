@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="tw.listen.pocket.qa09b">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35"/>
+    <application android:label="QA09B">
+        <provider android:name="qa09b.OutputProvider" android:authorities="tw.listen.pocket.qa09b.output" android:exported="true"/>
+    </application>
+    <instrumentation android:name="qa09b.Probe" android:targetPackage="tw.listen.pocket"/>
+    <instrumentation android:name="qa09b.Seed" android:targetPackage="tw.listen.pocket"/>
+    <instrumentation android:name="qa09b.Baseline" android:targetPackage="tw.listen.pocket"/>
+</manifest>

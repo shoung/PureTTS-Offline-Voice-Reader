@@ -71,7 +71,7 @@ final class ReaderPanels {
         int oldScroll=screen.equals(name) && root.getChildCount()>2 ? root.getChildAt(2).getScrollY():0;
         if(!screen.equals(name)){
             if(screen.equals("聲音克隆測試"))lab.close();
-            if(r()!=null && screen.equals("朗讀聲音"))r().stopPreview();
+            if(r()!=null && (screen.equals("朗讀聲音") || screen.equals("設定")))r().stopPreview();
         }
         screen=name;parent=back;heading.setText(L.t(name));sleepValue=null;
         if(root.getChildCount()>2)root.removeViews(2,root.getChildCount()-2);
@@ -178,6 +178,25 @@ final class ReaderPanels {
         show("設定",null);
         section(L.t("朗讀"));
         row(L.t("朗讀聲音"),L.t("內建聲線與 Android 系統語音"),language(r().language())+"  ›",this::voices);
+        Runnable toggle=()->{ r().setAiZhCorrection(!r().aiZhCorrection()); settings(); };
+        TextView tail=row(L.t("AI 中文破音字校正"),L.t("為 NeuTTS 中文聲線與個人聲線輔助選音。"),"",toggle);
+        android.widget.Switch control=new android.widget.Switch(a);
+        control.setChecked(r().aiZhCorrection());
+        control.setContentDescription(L.t("AI 中文破音字校正"));
+        control.setShowText(false);
+        control.setPadding(dp(10),0,0,0);
+        control.setMinHeight(dp(48));
+        control.setThumbTintList(android.content.res.ColorStateList.valueOf(control.isChecked()?a.accent():a.soft()));
+        control.setTrackTintList(android.content.res.ColorStateList.valueOf(control.isChecked()?(a.accent()&0xffffff)|0x66000000:faint()));
+        control.setOnClickListener(v->toggle.run());
+        ((LinearLayout)tail.getParent()).addView(control,-2,-2);
+        tail.setVisibility(View.GONE);
+        if(r().correctionAvailable() && r().book!=null){
+            row(L.t("同段試聽"),VoiceNames.builtIn(r().voiceId()),r().previewing(r().voiceId())?L.t("停止"):L.t("試聽"),()->{
+                r().previewVoice(r().voiceId(),()->{if(dialog!=null && screen.equals("設定"))settings();});
+                settings();
+            });
+        }
         sleepValue=row(L.t("睡眠定時"),L.t("時間到自動暫停，保留閱讀進度"),"",this::timer);updateTimer();
         row(L.t("聲音克隆測試"),null,L.t("實驗  ›"),lab::open);
         row(L.t("匯出 MP3"),null,"›",this::export);
@@ -250,7 +269,7 @@ final class ReaderPanels {
             row(L.t(reasons[i]),null,"›",()->{
                 android.net.Uri url=android.net.Uri.parse("https://github.com/shoung/PureTTS-Offline-Voice-Reader/issues/new")
                     .buildUpon().appendQueryParameter("title","[Voice report] "+category)
-                    .appendQueryParameter("body","PureTTS 0.8 — "+category+"\n\n").build();
+                    .appendQueryParameter("body","PureTTS 0.9 — "+category+"\n\n").build();
                 Intent it=new Intent(Intent.ACTION_VIEW,url);
                 Bundle extra=new Bundle();extra.putBinder("android.support.customtabs.extra.SESSION",null);
                 it.putExtras(extra);it.putExtra("android.support.customtabs.extra.TOOLBAR_COLOR",a.dark()?0xff24251f:0xfffaf6ec);
@@ -266,11 +285,15 @@ final class ReaderPanels {
         paragraph(L.t("極簡聽書")+"  ·  GetLight Games");
         paragraph(L.t("書本、進度和個人聲線儲存在手機內。錄音只用來建立自己的聲線，離開測試頁後即捨棄原音。可在歷史紀錄或聲音克隆測試頁個別刪除。"));
         paragraph(L.t("內建 NeuTTS 在手機完成朗讀。選用 Android 系統語音時，文字會交由該引擎處理。使用連網聲線時，文字可能傳至其伺服器。"));
+        paragraph(L.t("內建 Mili-TTS 使用本機破音字模型。"));
         paragraph(L.t("匯出的 MP3 會存放在你選擇的位置。若選擇雲端硬碟，檔案會由該服務處理。"));
         paragraph(L.t("回報由 GitHub 處理，提交後內容與帳號會公開。"));
         section(L.t("第三方授權"));
         row("PureTTS · MIT",null,"›",()->license("licenses/PureTTS-MIT.txt"));
         row("Jump3r · LGPL 2.1",null,"›",()->license("licenses/mp3/LGPL-2.1.txt"));
+        row("Mili-TTS · Apache 2.0",null,"›",()->license("licenses/mili/LICENSE"));
+        row("Mili-TTS · NOTICE",null,"›",()->license("licenses/mili/NOTICE.txt"));
+        row("Mili-TTS · Third-party",null,"›",()->license("licenses/mili/THIRD_PARTY.txt"));
         row("NeuTTS Mini 1",null,"›",()->license("licenses/model/LICENSE"));
         row(L.t("語音引擎與聲線"),null,"›",()->license("licenses/THIRD_PARTY_NOTICES.md"));
         row("Noto Serif TC",null,"›",()->license("OFL.txt"));
@@ -299,16 +322,18 @@ final class ReaderPanels {
             boolean os=opt.id.startsWith("system:");
             if(os!=system||first){section(os?L.t("Android 系統語音"):L.t("內建與個人聲線"));first=false;system=os;}
             boolean selected=opt.id.equals(r().voiceId());
-            TextView preview=row(opt.label,opt.detail+(selected?L.t("  ·  使用中"):""),L.t("試聽"),()->allow(opt,()->{
+            TextView preview=row(opt.label,opt.detail+(selected?L.t("  ·  使用中"):""),r().previewing(opt.id)?L.t("停止"):L.t("試聽"),()->allow(opt,()->{
                 r().stopPreview();r().selectVoice(opt.id);close();
             }));
-            preview.setContentDescription(L.t("試聽 ")+opt.label);
+            preview.setContentDescription((r().previewing(opt.id)?L.t("停止")+" ":L.t("試聽 "))+opt.label);
             preview.setPadding(dp(14),0,dp(14),0);
             preview.setGravity(Gravity.CENTER);preview.setMinimumHeight(dp(42));
             preview.setBackground(a.press(card(),7));
             preview.setOnClickListener(v->allow(opt,()->{
-                r().previewVoice(opt.id);
-                Toast.makeText(a,L.t("準備試聽 ")+opt.label,Toast.LENGTH_SHORT).show();
+                r().previewVoice(opt.id,()->{
+                    if(dialog!=null && screen.equals("朗讀聲音")) voices();
+                });
+                voices();
             }));
         }
         if(!system){
@@ -319,7 +344,7 @@ final class ReaderPanels {
             try{a.startActivity(new Intent("com.android.settings.TTS_SETTINGS"));refreshOnReturn=true;}
             catch(RuntimeException e){Toast.makeText(a,L.t("請到手機設定搜尋「文字轉語音」"),Toast.LENGTH_LONG).show();}
         });
-        paragraph(L.t("點聲線名稱即可選用。每種語言會分別記住上次的選擇。試聽會先暫停朗讀。"));
+        paragraph(L.t("點聲線名稱即可選用。中文試聽使用目前段落，試聽會先暫停朗讀。"));
     }
     private boolean refreshOnReturn;
     void resume(){

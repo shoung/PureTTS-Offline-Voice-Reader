@@ -1,5 +1,10 @@
 # 極簡聽書測試
 
+## 0.9 發行驗證
+
+- [雙引擎與 0.8 升級測試](qa09/README.md) 使用版本代碼 9。
+- [中文破音字校正、個人聲線與 MP3 測試](qa09b/README.md) 使用版本代碼 10。公開的 `PureTTS-0.9.apk` 與測試用 `PureTTS-0.9-yomi-test.apk` 內容相同。
+
 ## 0.8 發行驗證
 
 依 [建置說明](../BUILDING.md) 準備 Android SDK 和 JDK。以下指令會驗證 APK、AAB 的簽章和壓縮檔完整性，並在電腦上執行 TXT、Markdown、外部開啟與 EPUB 解析測試。

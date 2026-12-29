@@ -217,3 +217,15 @@ Android 系統語音	Android 系统语音	Android System Voices	Android シス�
 其他語音問題	其他语音问题	Other voice issue	その他の音声の問題	기타 음성 문제	Vấn đề khác về giọng đọc
 回報由 GitHub 處理，提交後內容與帳號會公開。	举报由 GitHub 处理，提交后内容和账号会公开。	GitHub processes reports. Your account and submitted text are public.	報告は GitHub で処理され、アカウントと内容が公開されます。	신고는 GitHub에서 처리되며 계정과 내용이 공개됩니다.	GitHub xử lý báo cáo. Tài khoản và nội dung đã gửi sẽ công khai.
 禁止冒用他人身分、欺騙或製作有害內容。	禁止冒充他人、欺骗或制作有害内容。	Do not impersonate anyone, deceive others or create harmful content.	なりすまし、詐欺、有害なコンテンツの作成は禁止です。	사칭, 기만, 유해 콘텐츠 제작은 금지됩니다.	Không mạo danh, lừa đảo hoặc tạo nội dung có hại.
+停止	停止	Stop	停止	중지	Dừng
+蘇晴	苏晴	Suqing	蘇晴	쑤칭	Tô Tình
+林溪	林溪	Linxi	林溪	린시	Lâm Khê
+陸川	陆川	Luchuan	陸川	루촨	Lục Xuyên
+離線 · 破音字模型	离线 · 多音字模型	Offline · Polyphone model	オフライン · 多音字モデル	오프라인 · 다음자 모델	Ngoại tuyến · Mô hình đa âm
+內建 Mili-TTS 使用本機破音字模型。	内置 Mili-TTS 使用本地多音字模型。	Built-in Mili-TTS uses a local polyphone model.	内蔵 Mili-TTS は端末内の多音字モデルを使用します。	내장 Mili-TTS는 기기 내 다음자 모델을 사용합니다.	Mili-TTS tích hợp dùng mô hình đa âm trên thiết bị.
+點聲線名稱即可選用。中文試聽使用目前段落，試聽會先暫停朗讀。	点击声线名称即可选用。中文试听使用当前段落，试听会先暂停朗读。	Tap a voice name to select it. Chinese previews use the current passage and pause playback.	声をタップして選択します。中国語の試聴には現在の段落を使い、読み上げを一時停止します。	목소리 이름을 눌러 선택하세요. 중국어 미리 듣기는 현재 문단을 사용하며 재생을 일시 중지합니다.	Chạm tên giọng để chọn. Nghe thử tiếng Trung dùng đoạn hiện tại và tạm dừng đọc.
+請選擇內建離線聲線或個人聲線	请选择内置离线声线或个人声线	Select a built-in offline or personal voice.	内蔵のオフライン音声か個人の声を選択してください。	내장 오프라인 음성 또는 개인 음성을 선택하세요.	Chọn giọng ngoại tuyến tích hợp hoặc giọng cá nhân.
+AI 中文破音字校正	AI 中文多音字校正	AI Chinese pronunciation correction	AI 中国語の多音字補正	AI 중국어 다독음 교정	Hiệu chỉnh âm đa âm tiếng Trung bằng AI
+為 NeuTTS 中文聲線與個人聲線輔助選音。	为 NeuTTS 中文声线与个人声线辅助选音。	Assist pronunciation for NeuTTS Chinese and personal voices.	NeuTTS の中国語音声と個人音声の読みを補助します。	NeuTTS 중국어 음성과 개인 음성의 발음 선택을 돕습니다.	Hỗ trợ chọn cách đọc cho giọng tiếng Trung NeuTTS và giọng cá nhân.
+已開啟	已开启	On	オン	켜짐	Đã bật
+同段試聽	同段试听	Preview current passage	現在の段落を試聴	현재 문단 미리 듣기	Nghe thử đoạn hiện tại

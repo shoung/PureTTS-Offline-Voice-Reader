@@ -2,6 +2,8 @@
 /__cmake_systeminformation/
 /native-build/
 /models/*.gguf
+/models/mili/*.gguf
+/engine/mili/*.a
 /engine/*.so
 /engine/lib/
 /engine/optimized/

@@ -67,11 +67,12 @@ public final class ReadingService extends Service {
         if (busy || exporting || closed || book==null || dest==null) return;
         String selected=voiceId();
         String language=effectiveLanguage;
-        boolean supported=("zh".equals(language) && selected.matches("mei|wei|mine")) ||
+        final boolean correction=aiZhCorrection();
+        boolean supported=("zh".equals(language) && selected.matches("mei|wei|mine|mili-suqing|mili-linxi|mili-luchuan")) ||
             ("en".equals(language) && selected.matches("amelia|oscar")) ||
             ("ko".equals(language) && selected.matches("minji|junho"));
         if (!supported || ("mine".equals(selected) && !hasClone())) {
-            toast(L.t(this,"請選擇 NeuTTS 離線聲線或個人聲線")); return;
+            toast(L.t(this,"請選擇內建離線聲線或個人聲線")); return;
         }
         if (playing) pause();
         stopPreview(); reset();
@@ -93,16 +94,16 @@ public final class ReadingService extends Service {
         jobs.execute(()->{
             voice.close();
             voice=new Narrator();
-            exports.execute(()->runExport(dest,snapshot,language,selected));
+            exports.execute(()->runExport(dest,snapshot,language,selected,correction));
         });
     }
-    private void runExport(android.net.Uri dest,Book snapshot,String language,String selected) {
+    private void runExport(android.net.Uri dest,Book snapshot,String language,String selected,boolean correction) {
         PowerManager.WakeLock lock=getSystemService(PowerManager.class).newWakeLock(
             PowerManager.PARTIAL_WAKE_LOCK,"tw.listen.pocket:export");
         boolean success=false;
         try {
             lock.acquire();
-            Mp3Export.run(getApplicationContext(),dest,snapshot,language,selected,new Mp3Export.Progress() {
+            Mp3Export.run(getApplicationContext(),dest,snapshot,language,selected,correction,new Mp3Export.Progress() {
                 public boolean cancelled() { return exportCancelled || closed; }
                 public void update(int completed,int total) {
                     int percent=(int)(100L*completed/Math.max(1,total));
@@ -157,7 +158,7 @@ public final class ReadingService extends Service {
     private String effectiveLanguage="zh";
     private long sleepUntil;
     private String warning="";
-    private int previewGeneration;
+    private volatile int previewGeneration;
     private AudioTrack previewTrack;
     public static final class VoiceOption {
         public final String id,label,detail;
@@ -261,6 +262,10 @@ public final class ReadingService extends Service {
         String[] nativeIds="zh".equals(effectiveLanguage)?new String[]{"mei","wei"}:
             "en".equals(effectiveLanguage)?new String[]{"amelia","oscar"}:
             "ko".equals(effectiveLanguage)?new String[]{"minji","junho"}:new String[0];
+        if ("zh".equals(effectiveLanguage)) {
+            for (String id:new String[]{"mili-suqing","mili-linxi","mili-luchuan"})
+                list.add(new VoiceOption(id,VoiceNames.builtIn(id),"Mili-TTS · "+L.t("離線 · 破音字模型"),false));
+        }
         for (String id:nativeIds) list.add(new VoiceOption(id,VoiceNames.builtIn(id),"NeuTTS · "+L.t("離線"),false));
         if ("zh".equals(effectiveLanguage) && hasClone()) list.add(new VoiceOption("mine",L.t("我的聲線"),L.t("離線"),false));
         ArrayList<SystemNarrator.Option> filtered=new ArrayList<>();
@@ -283,6 +288,26 @@ public final class ReadingService extends Service {
         else resume.edit().putString("voice:zh","mine").apply();
         return mineSelected();
     }
+    public boolean aiZhCorrection() { return resume.getBoolean("aiZhCorrection",false); }
+    public boolean correctionAvailable() {
+        return "zh".equals(effectiveLanguage) && voiceId().matches("mei|wei|mine");
+    }
+    public void setAiZhCorrection(boolean enabled) {
+        if (busy || aiZhCorrection()==enabled) return;
+        boolean affected=correctionAvailable(), was=playing;
+        stopPreview();
+        if (affected) {
+            if (was) pause();
+            reset();
+            offsetMs=0;
+        }
+        resume.edit().putBoolean("aiZhCorrection",enabled).apply();
+        if (affected) {
+            remember();
+            if (was) play();
+        }
+        changed();
+    }
     public void selectVoice(String id) {
         if (busy || id==null || id.equals(voiceId())) return;
         boolean valid=false;
@@ -299,6 +324,8 @@ public final class ReadingService extends Service {
     public boolean systemReady() { return systemReady; }
     public void stopPreview() {
         previewGeneration++;
+        previewId=null;
+        previewFinished=null;
         if (previewTrack!=null) {
             previewTrack.release();
             previewTrack=null;
@@ -310,15 +337,25 @@ public final class ReadingService extends Service {
             if (previewTrack==null) return;
             if (previewTrack.getPlayState()==AudioTrack.PLAYSTATE_PLAYING &&
                     previewTrack.getPlaybackHeadPosition()<previewFrames) ui.postDelayed(this,100);
-            else stopPreview();
+            else finishPreview();
         }
     };
     private int previewFrames;
-    public void previewVoice(String id) {
+    private String previewId;
+    private Runnable previewFinished;
+    boolean previewing(String id) { return id!=null && id.equals(previewId); }
+    private void finishPreview() {
+        Runnable callback=previewFinished;
+        stopPreview();
+        if (callback!=null) callback.run();
+    }
+    public void previewVoice(String id) { previewVoice(id,null); }
+    public void previewVoice(String id,Runnable finished) {
         if (busy || id==null) return;
+        if (previewing(id)) { stopPreview(); return; }
         String lang;
         switch (id) {
-            case "mei": case "wei": case "mine": lang="zh"; break;
+            case "mei": case "wei": case "mine": case "mili-suqing": case "mili-linxi": case "mili-luchuan": lang="zh"; break;
             case "amelia": case "oscar": lang="en"; break;
             case "minji": case "junho": lang="ko"; break;
             default:
@@ -329,17 +366,24 @@ public final class ReadingService extends Service {
         }
         if (playing) pause();
         reset(); stopPreview();
+        previewId=id;
+        previewFinished=finished;
         final int token=previewGeneration;
         final String language=lang;
         String sample="zh".equals(lang)?"你好，這是朗讀聲線的試聽。":
             "en".equals(lang)?"Hello, this is a voice preview.":
             "ko".equals(lang)?"안녕하세요. 음성 미리 듣기입니다.":"ja".equals(lang)?"こんにちは。音声の試聴です。":
             "vi".equals(lang)?"Xin chào, đây là bản nghe thử giọng đọc.":"Hello, this is a voice preview.";
+        final boolean correction=aiZhCorrection();
+        final String passage=finished!=null && "zh".equals(language) && "zh".equals(effectiveLanguage) && book!=null &&
+            position>=0 && position<book.parts.size() ? book.parts.get(position) : sample;
         jobs.execute(()->{
             try {
-                short[] pcm=voice.speak(getApplicationContext(),sample,language,id);
+                if (closed || token!=previewGeneration) return;
+                short[] pcm=voice.speak(getApplicationContext(),passage,language,id,correction);
                 ui.post(()->{
-                    if (closed || token!=previewGeneration || pcm==null || pcm.length==0) return;
+                    if (closed || token!=previewGeneration) return;
+                    if (pcm==null || pcm.length==0) { finishPreview(); toast(L.t("無法試聽聲線")); return; }
                     try {
                         previewFrames=pcm.length;
                         previewTrack=new AudioTrack.Builder().setAudioAttributes(speech)
@@ -348,10 +392,10 @@ public final class ReadingService extends Service {
                             .setBufferSizeInBytes(pcm.length*2).setTransferMode(AudioTrack.MODE_STATIC).build();
                         if (previewTrack.write(pcm,0,pcm.length)!=pcm.length) throw new IllegalStateException();
                         previewTrack.play(); ui.postDelayed(previewEnd,100);
-                    } catch (RuntimeException e) { stopPreview(); toast(L.t("無法試聽聲線")); }
+                    } catch (RuntimeException e) { finishPreview(); toast(L.t("無法試聽聲線")); }
                 });
             } catch (Exception | LinkageError | OutOfMemoryError e) {
-                ui.post(()->{ if (!closed && token==previewGeneration) toast(L.t("無法試聽聲線")); });
+                ui.post(()->{ if (!closed && token==previewGeneration) { finishPreview(); toast(L.t("無法試聽聲線")); } });
             }
         });
     }
@@ -459,6 +503,15 @@ public final class ReadingService extends Service {
         super.onCreate();
         L.init(this);
         resume=getSharedPreferences("page",MODE_PRIVATE);
+        // Keep the 0.8 Chinese default on an in-place upgrade, including users
+        // who never explicitly selected a voice. New installs use the new default.
+        if (!resume.contains("voice:zh")) {
+            try {
+                android.content.pm.PackageInfo info=getPackageManager().getPackageInfo(getPackageName(),0);
+                boolean upgrade=info.lastUpdateTime>info.firstInstallTime || resume.contains("id");
+                resume.edit().putString("voice:zh",upgrade?"mei":Narrator.defaultVoice("zh")).apply();
+            } catch (android.content.pm.PackageManager.NameNotFoundException ignored) { }
+        }
         rate=validRate(resume.getFloat("speed",1f));
         notices=getSystemService(NotificationManager.class);
         NotificationChannel channel=new NotificationChannel("read",L.t("朗讀"),NotificationManager.IMPORTANCE_LOW);
@@ -724,10 +777,11 @@ public final class ReadingService extends Service {
         int token=generation;
         String text=book.parts.get(target);
         String lang=effectiveLanguage, selected=voiceId();
+        final boolean correction=aiZhCorrection();
         jobs.execute(()->{
             if (closed || token!=generation) return;
             try {
-                short[] pcm=voice.speak(getApplicationContext(),text,lang,selected);
+                short[] pcm=voice.speak(getApplicationContext(),text,lang,selected,correction);
                 if (pcm==null || pcm.length==0) throw new java.io.IOException(L.t("語音合成未完成"));
                 ui.post(()->{
                     if (closed || token!=generation) return;

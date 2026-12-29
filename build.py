@@ -1,9 +1,9 @@
 """Build 極簡聽書 with the local Google SDK/NDK and JDK 21 on Windows.
-Run from this directory: python build.py . No Gradle, external server or app credentials.
+Run python build.py for the local 0.9 APK. Pass --bundle to also build a test AAB.
 """
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED, ZIP_STORED
-import hashlib, json, os, secrets, shutil, subprocess
+import hashlib, json, os, secrets, shutil, subprocess, sys
 
 root=Path(__file__).resolve().parent
 os.chdir(root)
@@ -15,7 +15,7 @@ clang=sdk/"android-ndk-r28c/toolchains/llvm/prebuilt/windows-x86_64/bin/clang.ex
 java=Path("app/src/main/java")
 main=java.parent
 abi="arm64-v8a"
-native=Path("engine/optimized")/abi
+native=Path("engine/optimized")/abi/"yomi"
 pdf=Path("engine/pdf")
 aar=pdf/"pdfbox-android-2.0.27.0.aar"
 pdfhashes={
@@ -62,9 +62,13 @@ def collect_jars():
     run("java","-cp",bt/"lib/d8.jar","com.android.tools.r8.D8","--release","--min-api","29",
         "--lib",platform,"--output",dex,d/"app.jar",*libs)
     run(clang,"--target=aarch64-linux-android29","-fPIC","-O2","-fvisibility=hidden","-shared",
-        "-Iengine/include",main/"cpp/paper.c","-L"+str(native),"-lneutts",
+        "-Iengine/include","-Iengine/mili",main/"cpp/paper.c","-L"+str(native),"-lneutts","-llog",
         "-Wl,-soname,libpaper.so,-z,max-page-size=16384,-z,now,-z,relro,--no-undefined,--strip-all",
         "-o",d/"libpaper.so")
+    run(clang,"--target=aarch64-linux-android29","-fPIC","-O2","-fvisibility=hidden","-shared",
+        "-Iengine/mili","-Iengine/include",main/"cpp/mili.c","engine/mili/libchibi_tts_ffi.a",
+        "-Wl,-soname,libmili.so,-z,max-page-size=16384,-z,now,-z,relro,--no-undefined,--strip-all",
+        "-Wl,--exclude-libs,ALL,--gc-sections","-llog","-ldl","-lm","-o",d/"libmili.so")
     return d
 
 def tree(z,local,dest):
@@ -72,7 +76,8 @@ def tree(z,local,dest):
         if f.is_file(): z.write(f,dest+"/"+f.relative_to(local).as_posix(),ZIP_DEFLATED,5)
 
 def build():
-    require_hash(bundletool,"378B5434CD1378BEF6B2BC527B8C7F0FF2584B273830335BCE54D6D0813C8584")
+    if "--bundle" in sys.argv:
+        require_hash(bundletool,"378B5434CD1378BEF6B2BC527B8C7F0FF2584B273830335BCE54D6D0813C8584")
     d=collect_jars()
     expected={"neutts-voice-encoder-q8_0.gguf":"716fae94ff76eabd4dca162e6b07f37f4c8b020478bf67ee84dc0b7f9a7a4f08",
               "neutts-backbone-q8_0.gguf":"03385d49ed39ff33cb560cb996b4d687c2bd504d9f9cc4bc1e829ee6deb7c119",
@@ -93,6 +98,18 @@ def build():
             "Project: https://git.iem.at/sciss/jump3r",ZIP_DEFLATED)
         z.write(d/"libpaper.so",f"lib/{abi}/libpaper.so",ZIP_STORED)
         z.write(native/"libneutts.so",f"lib/{abi}/libneutts.so",ZIP_STORED)
+        z.write(d/"libmili.so",f"lib/{abi}/libmili.so",ZIP_STORED)
+        for fn,sha in {
+            "mili-tts-zh-suqing-q8_0.gguf":"4bb9cca9b5d9ebbce627920893adddd4f0a4cd34e7c550fa536871c3f342db2b",
+            "mili-tts-zh-linxi-q8_0.gguf":"da0a7b9c4b30d4b363b5b02187fe316e71d80d660d1d8cbb46a58a53bbb7bc97",
+            "mili-tts-zh-luchuan-q8_0.gguf":"52a472d3fd8bb9e5ace8933175054f165fe993551ee9b67573cf2f334b129ddc",
+            "mili-yomi-zh-q8_0.gguf":"fb2c694ef77499d2764ba3dc23f904cedc418f1d611543b41b36e54754bfa476"
+        }.items():
+            path=Path("models/mili")/fn
+            require_hash(path,sha)
+            z.write(path,"assets/mili/"+fn,ZIP_DEFLATED,1)
+        for fn in ["LICENSE","NOTICE.txt","THIRD_PARTY.txt"]:
+            z.write(Path("engine/mili")/fn,"assets/licenses/mili/"+fn,ZIP_DEFLATED)
         tree(z,main/"assets","assets")
         tree(z,"engine/neutts-data","assets/tts/neutts-data")
         tree(z,"engine/licenses","assets/licenses/runtime")
@@ -128,9 +145,10 @@ def build():
         "--v4-signing-enabled","false","--out",d/"reader.apk",d/"aligned.apk")
     run(*signer,"verify","--verbose",d/"reader.apk")
     run(bt/"zipalign.exe","-c","-P","16","4",d/"reader.apk")
-    apk=Path("極簡聽書.apk")
+    apk=Path("PureTTS-0.9-yomi-test.apk")
     shutil.copyfile(d/"reader.apk",apk)
     print(apk,apk.stat().st_size,digest(apk))
+    if "--bundle" not in sys.argv: return
     # A base module uses aapt2's protobuf manifest/resources and the same
     # dex, native libraries and assets as the APK.
     module=d/"base-module.zip"
@@ -169,7 +187,7 @@ def build():
     rows=list(csv.DictReader(io.StringIO(sizes)))
     if not rows or max(int(row["MAX"]) for row in rows)>200_000_000:
         raise ValueError("Estimated Play download exceeds 200 MB or size check failed")
-    aab=Path("PureTTS-0.8.aab")
+    aab=Path("PureTTS-0.9-yomi-test.aab")
     shutil.copyfile(d/"signed.aab",aab)
     print(aab,aab.stat().st_size,digest(aab))
 

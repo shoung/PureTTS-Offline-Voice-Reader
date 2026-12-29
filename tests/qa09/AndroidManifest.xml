@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="tw.listen.pocket.qa09">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="35"/>
+    <application android:label="QA09" android:extractNativeLibs="false"/>
+    <instrumentation android:name="tw.listen.pocket.Seed" android:targetPackage="tw.listen.pocket.qa09"/>
+    <instrumentation android:name="tw.listen.pocket.SpeechCheck" android:targetPackage="tw.listen.pocket.qa09"/>
+</manifest>

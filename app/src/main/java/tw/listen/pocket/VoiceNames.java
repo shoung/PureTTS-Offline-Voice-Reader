@@ -7,6 +7,9 @@ import java.util.*;
 final class VoiceNames {
     static String builtIn(String id){
         switch(id){
+            case "mili-suqing":return L.t("蘇晴");
+            case "mili-linxi":return L.t("林溪");
+            case "mili-luchuan":return L.t("陸川");
             case "mine":return L.t("我的聲線");
             case "mei":case "amelia":case "minji":return L.t("女聲");
             case "wei":case "oscar":case "junho":return L.t("男聲");

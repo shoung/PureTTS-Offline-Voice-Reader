@@ -5,6 +5,8 @@
 #include <string.h>
 #include <limits.h>
 #include "neutts.h"
+#include "neutts_yomi.h"
+#include <android/log.h>
 
 // Lifetime and all calls are confined to the synthesis executor.
 typedef struct {
@@ -97,7 +99,7 @@ JNIEXPORT void JNICALL Java_tw_listen_pocket_Narrator_createNativeVoice(JNIEnv *
     jint value=(jint)flags;
     (*env)->SetIntArrayRegion(env,warnings,0,1,&value);
 }
-JNIEXPORT jshortArray JNICALL Java_tw_listen_pocket_Narrator_render(JNIEnv *env, jclass clazz, jlong handle, jbyteArray input, jstring language) {
+static jshortArray renderSpeech(JNIEnv *env, jlong handle, jbyteArray input, jstring language, const yomi_bridge *bridge) {
     Narrator *n = (Narrator *)(intptr_t)handle;
     if (!n) { fail(env, "Closed engine"); return NULL; }
     jsize bytes = (*env)->GetArrayLength(env, input);
@@ -108,7 +110,13 @@ JNIEXPORT jshortArray JNICALL Java_tw_listen_pocket_Narrator_render(JNIEnv *env,
     neutts_audio *audio = NULL;
     const char *lang=(*env)->GetStringUTFChars(env,language,NULL);
     if (!lang) { free(text); return NULL; }
-    neutts_status rc = neutts_synthesize(n->model, n->voice, text, lang, 42, &audio);
+    neutts_status rc;
+    if (bridge && !strcmp(lang,"zh")) {
+        yomi_stats stats={0};
+        rc=neutts_synthesize_assisted(n->model,n->voice,text,42,&audio,bridge->read,bridge->model,&stats);
+        __android_log_print(ANDROID_LOG_DEBUG,"PureTTS-Yomi","NeuTTS calls=%u accepted=%u changed=%u rc=%d",
+                            stats.calls,stats.accepted,stats.changed,rc);
+    } else rc=neutts_synthesize(n->model,n->voice,text,lang,42,&audio);
     (*env)->ReleaseStringUTFChars(env,language,lang);
     free(text);
     if (rc != NEUTTS_OK || !audio || neutts_audio_cut_short(audio)) {
@@ -134,6 +142,12 @@ JNIEXPORT jshortArray JNICALL Java_tw_listen_pocket_Narrator_render(JNIEnv *env,
     }
     neutts_audio_free(audio);
     return result;
+}
+JNIEXPORT jshortArray JNICALL Java_tw_listen_pocket_Narrator_render(JNIEnv *env, jclass clazz,jlong handle,jbyteArray input,jstring language) {
+    return renderSpeech(env,handle,input,language,NULL);
+}
+JNIEXPORT jshortArray JNICALL Java_tw_listen_pocket_Narrator_renderAssisted(JNIEnv *env,jclass clazz,jlong handle,jbyteArray input,jstring language,jlong bridge) {
+    return renderSpeech(env,handle,input,language,(const yomi_bridge*)(intptr_t)bridge);
 }
 JNIEXPORT void JNICALL Java_tw_listen_pocket_Narrator_closeEngine(JNIEnv *env, jclass clazz, jlong handle) {
     dispose((Narrator *)(intptr_t)handle);

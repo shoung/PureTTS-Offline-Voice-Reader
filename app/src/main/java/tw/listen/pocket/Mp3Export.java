@@ -58,6 +58,9 @@ final class Mp3Export {
     }
 
     static void run(Context context, Uri destination, Book book, String language, String voice, Progress progress) throws IOException {
+        run(context,destination,book,language,voice,false,progress);
+    }
+    static void run(Context context, Uri destination, Book book, String language, String voice, boolean correction, Progress progress) throws IOException {
         if (destination==null || !"content".equals(destination.getScheme())) throw new IOException("Invalid destination");
         // Never truncate an existing nonempty document. Some providers do not expose a size.
         try (InputStream in=context.getContentResolver().openInputStream(destination)) {
@@ -75,7 +78,7 @@ final class Mp3Export {
                     int total=book.parts.size();
                     for (int i=0;i<total;i++) {
                         if (progress.cancelled()) throw new InterruptedIOException("Cancelled");
-                        short[] pcm=narrator.speak(context,book.parts.get(i),language,voice);
+                        short[] pcm=narrator.speak(context,book.parts.get(i),language,voice,correction);
                         if (pcm==null || pcm.length==0) throw new IOException("Speech synthesis failed");
                         if (progress.cancelled()) throw new InterruptedIOException("Cancelled");
                         encoder.write(pcm,out);

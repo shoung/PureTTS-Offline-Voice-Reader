@@ -1,5 +1,7 @@
 # NeuTTS Mini 1 Android 原生函式庫
 
+0.9 版（版本代碼 10）由擎光遊戲 GetLight Games 修改中文語音前端。tools/build_neutts_yomi.py 以本機上游 zh_g2p.cpp 產生修改副本，保留正規化後的位置，並為經使用者啟用的中文朗讀提供逐字拼音回呼。無法對應、低信心或詞典未知的候選保留原讀音。語音參考逐字稿及建立聲線程序維持原路徑。修改來源見 engine/mili/neutts_yomi.inc 及 assisted_sink.inc，輸出位在 engine/optimized/arm64-v8a/yomi。
+
 ## 來源與授權
 
 - 官方來源 https://github.com/neuphonic/neutts ，標籤 v2.0.0，提交 79e7b13ae74996e6883f3b716d037cafda5a306a。
