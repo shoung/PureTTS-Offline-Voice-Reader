@@ -30,10 +30,12 @@ def main():
         pause(5)
     else:
         tap(540, 1740)  # play
-        pause(20)
+        pause(12)
         adb('shell', 'input', 'keyevent', '3')
         pause(2)
         adb('shell', 'input', 'swipe', '530', '0', '530', '1500', '650')
+        pause(2)
+        adb('shell', 'cmd', 'statusbar', 'expand-notifications')
         pause(2)
         (OUT / 'screens' / 'playback-notification.png').write_bytes(adb('exec-out', 'screencap', '-p'))
         tap(930, 740)  # pause in the media control

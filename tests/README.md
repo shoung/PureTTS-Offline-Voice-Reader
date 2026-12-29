@@ -1,4 +1,18 @@
-# 離線匯入測試
+# 極簡聽書測試
+
+## 0.8 發行驗證
+
+依 [建置說明](../BUILDING.md) 準備 Android SDK 和 JDK。以下指令會驗證 APK、AAB 的簽章和壓縮檔完整性，並在電腦上執行 TXT、Markdown、外部開啟與 EPUB 解析測試。
+
+```powershell
+python -X utf8 tests/qa08_verify.py --apk 極簡聽書.apk --aab PureTTS-0.8.aab
+```
+
+介面測試使用獨立 Android 15 模擬器，序號為 `emulator-5580`。將 ADB 放在 `.build/sdk/platform-tools`，先安裝 APK，將介面切到英文並回到有 Settings 按鈕的閱讀畫面。執行 `python -X utf8 tests/qa08_locales.py`，會依序切換六種語言，檢查設定標題與語言選項，最後停在英文。結果寫入 `.build/qa08/locales.log`。
+
+`qa08_fixtures.py` 可產生中英文測試書。`qa08_record.py` 使用固定座標，只適用於測試用的 1080 × 1920 虛擬裝置。錄影前請先確認使用測試書，並關閉私人通知。錄影留在本機。
+
+## 離線匯入測試
 
 在專案根目錄以 PowerShell 和 JDK 21 執行。測試替身只用於電腦上的 Java 測試，APK 的建置只讀取 `app/src/main`。
 
