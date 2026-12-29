@@ -32,6 +32,10 @@ Download the APK above on your phone and open it with Android's package installe
 3. 點齒輪設定睡眠定時、切換介面語言，或在「聲音克隆測試」用自己的聲音建立中文聲線。請勿冒用他人身分。
 4. 選內建或個人聲線，點「匯出 MP3」，指定新檔案即可從第一段匯出整本書。匯出期間可以取消，取消後儲存位置可能留下空檔案。請只匯出有權使用的內容。
 
+## 客服 · Support
+
+[hello@getlight.cc](mailto:hello@getlight.cc) · GetLight Games
+
 ## License
 
 The original application code is available under the [MIT License](LICENSE). NeuTTS, model weights, voice samples, runtime data, fonts and dependencies have their own terms. See [NOTICE.md](NOTICE.md) before redistributing. The MIT license does not grant rights to third-party materials or the GetLight Games brand.

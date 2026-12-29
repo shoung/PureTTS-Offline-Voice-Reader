@@ -10,6 +10,10 @@
 /GooglePlay/screenshots/
 /GooglePlay/*.zip
 /GooglePlay/*.md
+/GooglePlay/privacy.html
+/GooglePlay/*.txt
+/PureTTS-*-GooglePlay.zip
+/驗收紀錄-0.8/
 /驗收紀錄*.md
 /極簡聽書.webp
 *.jks

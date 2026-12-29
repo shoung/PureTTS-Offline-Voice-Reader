@@ -19,7 +19,7 @@ def main():
     a = p.parse_args()
     remote = '/sdcard/qa08-' + a.mode + '.mp4'
     proc = subprocess.Popen(ADB + ['shell', 'screenrecord', '--size', '720x1280',
-        '--bit-rate', '3000000', '--time-limit', '20', remote])
+        '--bit-rate', '3000000', '--time-limit', '35' if a.mode == 'playback' else '20', remote])
     pause(2)
     if a.mode == 'export':
         tap(500, 1110)  # export setting
@@ -30,11 +30,14 @@ def main():
         pause(5)
     else:
         tap(540, 1740)  # play
-        pause(3)
+        pause(20)
         adb('shell', 'input', 'keyevent', '3')
         pause(2)
         adb('shell', 'input', 'swipe', '530', '0', '530', '1500', '650')
-        pause(5)
+        pause(2)
+        (OUT / 'screens' / 'playback-notification.png').write_bytes(adb('exec-out', 'screencap', '-p'))
+        tap(930, 740)  # pause in the media control
+        pause(4)
     proc.wait(timeout=35)
     subprocess.run(ADB + ['pull', remote, str(OUT / (a.mode + '.mp4'))], check=True)
 
